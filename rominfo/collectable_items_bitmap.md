@@ -39,7 +39,7 @@ P-bags on the bridge.
 
 | Room 8 | Room 9 |
 |--------|--------|
-| ![candle_room](candle_room.png) | ![crumble_bridge](crumble_bridge.png) |
+| ![candle_room](images/p1room8.png) | ![crumble_bridge](images/p1room9.png) |
 
 The data for these two rooms is in `$684` (calculated as `$680 + 8 / 2`).
 
