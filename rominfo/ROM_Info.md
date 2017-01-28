@@ -6,3 +6,4 @@
 * [Structure of PRG banks](PRG_bank_info.md)
 * [How doors in towns workd](town-doors.md)
 * [How world numbers work in the overworld destination table](world_numbers.md)
+* [Testing](test.md)
