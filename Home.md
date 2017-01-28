@@ -7,7 +7,7 @@ such as strategy, techniques or history as well.
 
 ## Resources
 
-[ROM_Info]
+[[ROM_Info]]
 
 ## External Resources
 
