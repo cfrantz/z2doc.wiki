@@ -149,3 +149,11 @@ Now that the ROM is set up to handle another overworld, we can create
 a new one.  Since the PRG banks contain code and data, the easiest way to
 accomplish this is to copy an existing overworld bank into bank 7 and
 then edit the maps.
+
+## TODO
+
+* Figure out where the taken items bitmap is for overworld 3.  Does it end
+up sharing the bitmap with the *towns* world?
+
+* Figure out the North/South dividing line for overworld 3.  In vanilla,
+there is a table in bank 7 at `$cb32` which has the mason-dixon line.
