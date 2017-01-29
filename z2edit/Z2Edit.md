@@ -6,6 +6,7 @@ Z2Edit is a ROM Editor for the 8-bit Nintendo game *Zelda II: The Adventure of L
 
 * Awesome [ImGui](https://github.com/ocornut/imgui) based user interface.
 * [Overworld editing](overworld-editor).
+* [MultiMap Viewer](multimap-viewer) for visualizing connected sideview areas.
 * [Sideview map editing](sideview-editor).
 * Object and Sprite editing (not yet).
 * Palette editing (not yet).
