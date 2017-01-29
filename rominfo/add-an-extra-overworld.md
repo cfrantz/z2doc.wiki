@@ -21,12 +21,12 @@ the game, we can add another overworld.
 Here is the lookup table for selecting a ROM bank based on overworld nubmers
 (where `N` is whatever bank we store overworld 3 into):
 
-|Prev. World \ Next World | 0 | 1 | 2 | 3 |
-|------------------------:|---|---|---|---|
-| 0                       | 1 | 1 | 2 | N |
-| 1                       | 1 | 1 | 2 | N |
-| 2                       | 1 | 2 | 2 | N |
-| 3                       | 1 | N | 2 | N |
+|Prev. World &#9660; / Next World &#9654; | 0 | 1 | 2 | 3 |
+|--:|---|---|---|---|
+| 0 | 1 | 1 | 2 | N |
+| 1 | 1 | 1 | 2 | N |
+| 2 | 1 | 2 | 2 | N |
+| 3 | 1 | N | 2 | N |
 
 
 ### Increase the ROM size
