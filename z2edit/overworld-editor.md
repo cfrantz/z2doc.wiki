@@ -52,8 +52,10 @@ editor.
 * Select which map to edit.
 * Show or Hide overworld connection IDs.
 * Edit overworld connections.
+* Edit overworld encounter destinations.
 * Save the edited map into the ROM.
 * Change the zoom level.
+* See information about where the overworld map is stored in the ROM.
 
 ### Overworld connections
 
@@ -71,6 +73,9 @@ the connection data.
 
 The `Entry` field is which connection in the list of connections is being
 displayed.
+
+The `View Area` button opens the *MultiMap* view, showing you the destination
+side-scroll area and all the areas it is connected to.
 
 The `xpos` and `ypos` are coordinates on the overworld which activate this
 connection.
@@ -100,7 +105,7 @@ In the right-click context popup, changing the *Swap* field will swap the
 transfer ID with the ID you select.  More precisely, the position,
 connection and properties will be exhanged with the new ID, making the new
 ID the transfer table entry for that location on the map.  Allowing the
-exchange of IDs is necessary because of some of the in connection
+exchange of IDs is necessary because of some of the connection
 table requirements.
 
 The other items in the context window allow behave just as they do in the
@@ -130,3 +135,34 @@ Vanilla game connectors:
 * ID 41 connects West and East Hyrule, via the raft.
 * ID 42 connects West Hyrule and Death Mountain near Saria Town.
 * ID 43 connects West Hyrule and Death Mountain near the graveyard.
+
+### Overworld Encounters
+
+When Link gets a random encounter on the overworld, he is taken to
+a side-view combat area based on the type of overworld tile he was
+standing on at the time of the encounter (grass, desert, etc).
+Furthermore, every overworld has a north/south dividing line, allowing
+the game designer to send Link to different enounters based on whether
+he is on the North or South side of the map.
+
+The `Encounters` popup allows you to change both the location of the
+North/South line, and the side-view area for each tile type.
+
+![encounter-popup](images/encounter-editor-popup.png)
+
+The `North/South Dividing Line` determines which vertical position divides
+the overworld map between North and South sides.
+
+The rest of the fields allow you to select which side-view area Link
+will be sent to for an encounter.  The `Screen` field allows you to control
+where Link appears in each area.  In the vanilla game, all encounter areas are
+3 screens wide, so the default is for link to appear in the middle.
+
+NOTE: The encounter destinations are *per bank*, not *per world*.  This
+means that Western Hyrule and Death Mountain transfer link to the same
+*numbered* area for a given encounter type *in each respective world*.
+For example, in the vanilla game, a desert encounter in Western Hyrule
+or Death Mountain sends link to area `29`.  However, Link is sent to
+area `29` of whichever world he is in: in Western Hyrule, he is sent to
+`west_hyrule 29`, and in Death Mountain, he is sent to `death_mountain
+29`.
