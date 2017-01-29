@@ -93,7 +93,7 @@ You'll note the extra store to `$769`.  The lookup-table code is actually
 and could be replaced with `NOP`s.
 
 You'll also note the load from `$bfe0` refered to as a *pseudo-bank*.
-Read on.
+This will be covered in **Loading the correct CHR banks**.
 
 ### Loading the correct overworld map
 
