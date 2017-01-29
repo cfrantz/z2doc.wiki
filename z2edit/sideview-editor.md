@@ -55,6 +55,7 @@ drawing this map.  This seems to be typically used for item rooms, such as
 
 This is the list of commands used to draw this map.
 
-TODO(cfrantz): Expand this section
+TODO(cfrantz): Expand this section.  For now, refer to [Dwedit's information
+on DataCrystal](http://datacrystal.romhacking.net/wiki/Zelda_II:_The_Adventure_of_Link:ROM_map#Dwedit.27s_documents_.28unsorted.29).
 
 
