@@ -16,7 +16,7 @@ In the vanilla game, the game code copies compressed overworld maps from
 ROM to `$7c00 - $7f80`, and then builds a table of pointers to rows at `$6000`.
 **Dwedit**'s documentation and casual inspection suggest that the area of
 RAM located at `$7a00 - $7bff` is unused.  If we were to use this area for
-the overword, we could store compress overworld maps from `$7a00 - $7f80`,
+the overword, we could store compressed overworld maps from `$7a00 - $7f80`,
 giving us a total of 1408 bytes for overworlds.
 
 The code which copies from ROM to RAM is located in bank 7, at `$cdc1`.
@@ -197,10 +197,10 @@ At this point, your modified ROM should function equivalently to a vanilla
 ROM, but the size of compressed overworlds has increased from 896 bytes to
 1408 bytes.
 
-# Increasing the size of overworld maps
+## Increasing the dimensions of overworld maps
 
-It is also possible to increase the overworld map size from 64 x 75 tiles
-to 64 x 97 tiles.
+It is also possible to increase the overworld map dimensions from
+64 x 75 tiles to 64 x 97 tiles.
 
 This size limitation is based on the overworld destinations table
 
@@ -242,3 +242,11 @@ code which checks the overworld dimensions at `$83cf` in that bank:
 You also must change these `$4b`s into `$60`s.
 
 Now you have a Zelda2 ROM capable of supporting 64 x 96 tile overworlds.
+
+## More
+
+There is another copy loop in bank 7 at `$cdf5` which copies the overworld
+destination table from ROM to `$6a00` in RAM.  The length of this copy loop
+is exactly `$258` bytes.  It is very likely we could use our generalized
+copy loop to copy `$280` bytes with no ill effects.  This would also free up
+a few more bytes in bank 7.
