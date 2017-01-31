@@ -59,53 +59,28 @@ Normalized World Number and stores these values at `$706` and `$707`
 respectively.  It then calls a subroutine at `$cd40` (in bank 7) to
 determine the ROM bank number.
 
-1. Using the normalized world number, look up the bank number in a
-   lookup table located at `$cb47`.
 
-   ```
-   cd40: ac0707        LDY $0707
-   cd43: b9b7c4        LDA $c4b7,Y  # cb47: 01 03 03 04 04 05 00 00 00 ...
-   ```
+```
+cd40: ac0707        LDY $0707    # Normalized world number into Y
+cd43: b9b7c4        LDA $c4b7,Y  # Load bank number from table
+                                 # cb47: 01 03 03 04 04 05 00 00 00 ...
 
-1. If the normalized world number is not `1` (not one of West Hyrule, East
-   Hyrule, DM or MZ), then jump to `$cd59`.
+cd46: c901          CMP #$01     # Bank 1 represents overworlds
+cd48: d00f          BNE $0f      # if not overworld, then done
+                                 # Determine if we really want bank 1 or 2
 
-   ```
-   cd46: c901          CMP #$01
-   cd48: d00f          BNE $0f
-   ```
+cd4a: ac0607        LDY $0706    # Get the overworld index
+cd4d: f00a          BEQ $0a      # If index==0 then WestHy (bank1).  done.
+cd4f: 88            DEY          # Decrement index
+cd50: d005          BNE $05      # If index!=0 then EastHy (bank2).
+cd52: ac0a07        LDY $070a    # index was 1, so its either DM or MZ.
+                                 # Use the previous overworld ($070a) to
+                                 # determin if bank 1 or bank 2.
 
-1. Load the value of the overworld number.  If it is `0` (West Hyrule), then
-   jump to `$cd59`.
-
-   ```
-   cd4a: ac0607        LDY $0706
-   cd4d: f00a          BEQ $0a
-   ```
-
-1. Decrement the overworld number.  If it is not `0` (e.g. was not `1`, DM),
-   then it must be overworld `2`.  Jump to `$cd57`.
-
-   ```
-   cd4f: 88            DEY
-   cd50: d005          BNE $05
-   ```
-
-1. Check the previous overworld number.  If it was `0` (Western Hyrule),
-   then we want bank `1`, which is the current value in the `A` register.
-
-   ```
-   cd52: ac0a07        LDY $070a  # previous overworld believed to be stored here.
-   cd55: f002          BEQ $02
-   ```
-
-1. A jump to `$cd57` means we want bank `2`.  The next instruction stores
-   whichever value is in the `A` register.
-
-   ```
-   cd57: a902          LDA #$02
-   cd59: 8d6907        STA $0769
-   ```
+cd55: f002          BEQ $02      # If Y==0, then bank 1.
+cd57: a902          LDA #$02     # Load bank 2
+cd59: 8d6907        STA $0769    # Store desired bank number
+```
 
 ### TL;DR
 
