@@ -7,7 +7,7 @@
 * [How doors in towns work](town-doors)
 * [How world numbers work in the overworld destination table](world_numbers)
 
-Experimental Hacks
+# Experimental Hacks
 
 * [Bigger Overworlds](bigger-overworlds)
 * [Hacking in an extra Overworld](add-an-extra-overworld)
