@@ -172,7 +172,7 @@ cdd7: a900          LDA #$00        # put destination $7a00 into $20-$21
 cdd9: 8520          STA $20
 cddb: a97a          LDA #$7a
 cddd: 8521          STA $21
-cddf: a207          LDX #$0b        # 11 half-pages == 1408 bytes
+cddf: a20b          LDX #$0b        # 11 half-pages == 1408 bytes
 cde1: 209bcd        JSR $cd9b       # copy
 ```
 
@@ -190,7 +190,7 @@ rows at in RAM at `$6000`.  We have to change this value as well.
 We just have to change the high word of the pointer to `$7a`:
 
 ```
-87f7: a97c          LDA #$7a
+87f7: a97a          LDA #$7a
 ```
 
 At this point, your modified ROM should function equivalently to a vanilla
