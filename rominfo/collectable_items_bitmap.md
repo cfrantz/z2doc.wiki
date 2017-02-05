@@ -14,20 +14,20 @@ side-scroll areas, and each side-scroll area can be up to 4 screens wide.
 
 Therefore, each "world" bitmap is 32 bytes long.
 
-| ROM Bank | World | Description          | Base Address |
-|---------:|------:|----------------------|-------------:|
-| 1        | 0     | West Hyrule          | `$600` |
-| 1 & 2    | 1     | Death Mt. / Maze Is. | `$620` |
-| 2        | 2     | East Hyrule          | `$640` |
-| 3        | 4, 10 | Towns                | `$660` |
-| 4        | 12, 12, 14 | Palaces 1, 2, 5 | `$680` |
-| 4        | 16, 17, 18 | Palaces 3, 4, 6 | `$6a0` |
-| 5        | 22    | Great Palace         | `$6c0` |
+| ROM Bank | Overworld | World | Description          | Base Address |
+|---------:|----------:|------:|----------------------|-------------:|
+| 1        | 0         |0     | West Hyrule           | `$600` |
+| 1 & 2    | 1         |0     | Death Mt. / Maze Is.  | `$620` |
+| 2        | 2         |0     | East Hyrule           | `$640` |
+| 3        | x         |1, 2  | Towns                 | `$660` |
+| 4        | x         |3     | Palaces 1, 2, 5       | `$680` |
+| 4        | x         |4     | Palaces 3, 4, 6       | `$6a0` |
+| 5        | x         |5     | Great Palace          | `$6c0` |
 
 To calculate which bit represents which screen:
 
 ```
-addr = lookup_base_address(bank, world) + (sidescroll_area / 2);
+addr = lookup_base_address(overworld, world) + (sidescroll_area / 2);
 bit = 7 - (screen_num + 4 * (sidescroll_area & 1));
 ```
 
