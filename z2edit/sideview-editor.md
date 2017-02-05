@@ -15,6 +15,7 @@ Sections:
 * [Map Commands](sideview-editor#Map Commands)
 * [Map Connections](sideview-connections)
 * [Enemy List](sideview-enemy-list)
+* [Item Availability](sideview-item-availability)
 
 ### Map Commands
 

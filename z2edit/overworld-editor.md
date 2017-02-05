@@ -71,16 +71,33 @@ the connection data.
 
 ![connection-context](images/connection-editor-popup.png)
 
-The `Entry` field is which connection in the list of connections is being
+* The `Entry` field is which connection in the list of connections is being
 displayed.
 
-The `View Area` button opens the *MultiMap* view, showing you the destination
+* The `View Area` button opens the *MultiMap* view, showing you the destination
 side-scroll area and all the areas it is connected to.
 
-The `xpos` and `ypos` are coordinates on the overworld which activate this
+* The `xpos` and `ypos` are coordinates on the overworld which activate this
 connection.
 
-The `map` and `world` are where the connection connects to.
+* The `map` value controls which sideview area to enter.
+
+* The `w` and `ov` values control which world and overworld to connect to. 
+
+  * When connecting to a sideview area that is part of the current overworld,
+    `w` and `ov` should both be zero.
+  * When connecting to another overworld, `w` should be zero and `ov` should
+    be the number of the overworld.  An `ov` of `1` always refers to the
+    second overworld in the same bank as the current overworld:
+    * From Western Hyrule, `ov = 1` means Death Mountain.
+    * From Eastern Hyrule, `ov = 1` means Maze Island.
+  * When connecting to another world (such as a palace), `w` should be the
+    world number and `ov` should be the number of the current overworld.
+    This is used to control which overworld Link returns to when he
+    exits the destination world.
+  * NOTE: The `w` and `ov` fields allow you to enter the full range of values
+    supported by those fields, including illegal values.  For example,
+    `ov = 3` does not exist.  Setting an illegal value has undefined behavior.
 
 There are several properties which control the behavior of a connection.
 
