@@ -16,6 +16,7 @@ Sections:
 * [Map Connections](sideview-connections)
 * [Enemy List](sideview-enemy-list)
 * [Item Availability](sideview-item-availability)
+* [Swap](sideview-swap)
 
 ### Map Commands
 
