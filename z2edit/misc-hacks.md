@@ -42,3 +42,20 @@ apart, and ultimately which boss will spawn in the boss room.
 
   When this option is selected, Palace 2 must use an odd overworld connection
   ID, and Palace 5 must use an even overworld connection ID.
+
+## Palace Continue
+
+The *Palace Continue* option controls how Continue option works after a death
+in a Palace.
+
+1. Vanilla (continue only from P7)
+
+   The orginal game only allows you to continue in Palace 7.
+
+1. Continue from any palace
+
+   You can continue at the beginning of any palace.
+
+1. Never continue from palaces
+
+   You will always restart the game back at the beginning.
