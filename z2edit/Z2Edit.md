@@ -12,6 +12,14 @@ Z2Edit is a ROM Editor for the 8-bit Nintendo game *Zelda II: The Adventure of L
 * Palette editing (not yet).
 * Configuration via [protobufs](https://github.com/google/protobuf).
 
+## Downloads
+
+* See the [releases](releases) page.
+
+## Video Introudction
+
+[![video](https://img.youtube.com/vi/4dgRAUzeAa0/0.jpg)](https://www.youtube.com/watch?v=4dgRAUzeAa0)
+
 ## Known Bugs
 
 * See the [Known Bugs](known-bugs) list.
