@@ -8,8 +8,12 @@ Z2Edit is a ROM Editor for the 8-bit Nintendo game *Zelda II: The Adventure of L
 * [Overworld editing](overworld-editor).
 * [MultiMap Viewer](multimap-viewer) for visualizing connected sideview areas.
 * [Sideview map editing](sideview-editor).
-* Object and Sprite editing (not yet).
-* Palette editing (not yet).
+* Apply [Miscellaneous Hacks](misc-hacks.md)
+* Palette editing.
+* Edit data tables, including
+  [Enemy Attributes](enemy-attributes.md),
+  [Experience](experience-table.md), and
+  [Palace Attributes](palace-graphics.md).
 * Configuration via [protobufs](https://github.com/google/protobuf).
 
 ## Downloads
