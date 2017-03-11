@@ -2,7 +2,7 @@
 
 * Version 0.1.0-alpha5 (10 Mar 2017)
 
-  [z2edit-windows-v0.1.0-alpha4.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peaXU5a3BkRGxzRG8)
+  [z2edit-windows-v0.1.0-alpha5.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peaXU5a3BkRGxzRG8)
 
   * Import/Export CHR banks as `BMP` files.
   * Fix a bug editing enemylists in the second set of maps in a bank (e.g.
