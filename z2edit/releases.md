@@ -1,4 +1,14 @@
 # Releases
+* Version 0.1.1 (17 Mar 2017)
+
+  [z2edit-windows-v0.1.1.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peZHB5c0QtOFdLZWs)
+
+  * Add the item availability bitmap to the keepout area.
+  * Write new enemy HP values back to the ROM.
+  * Ability to disable turning palaces to stone.
+  * Ability to decode game text in hexdumps.
+  * Arbitrary decision to drop the alpha label.
+
 
 * Version 0.1.0-alpha5 (10 Mar 2017)
 
