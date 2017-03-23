@@ -1,4 +1,13 @@
 # Releases
+
+* Version 0.1.2 (22 Mar 2017)
+
+  [z2edit-windows-v0.1.2.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peM3pibGRwRTdmSUU)
+
+  * Add a menu item for running scripts.
+  * Add a command to write text into the ROM.
+  * Add a 6502 assembler.
+
 * Version 0.1.1 (17 Mar 2017)
 
   [z2edit-windows-v0.1.1.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peZHB5c0QtOFdLZWs)
