@@ -4,6 +4,14 @@ The *Enemy Attributes* table allows you to control the various attributes
 of each enemy, including their hit points, color, experience values and
 various types of immunity.
 
+NOTE: The same enemies exist in several of the Zelda 2 *worlds* (e.g.
+West Hyrule, East Hyrule, Palaces).  Although these enemies appear to
+be the same, you should think of them as separate enemies.
+
+For example, *Bots* in overword areas and palace areas can have
+different strengths (in the vanilla game, bots in West Hyrule have 3
+hit points, and bots in Palaces 1, 2 & 5 have 4 hit points). 
+
 ![enemy-attribtes](images/enemy-attributes.png)
 
 ### Category
