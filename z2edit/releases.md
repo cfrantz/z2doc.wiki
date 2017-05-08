@@ -1,5 +1,14 @@
 # Releases
 
+* Version 0.2.1 (07 May 2017)
+
+  [z2edit-windows-v0.2.1.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peZmRlWXZ5ZTI1aXM)
+
+  * Implement a project file which keeps edit history.
+  * Fix the continue from palaces hack.
+  * Add source/destination labels for swap/copy.
+  * Fix rendering background maps during editing.
+
 * Version 0.1.2 (22 Mar 2017)
 
   [z2edit-windows-v0.1.2.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peM3pibGRwRTdmSUU)
