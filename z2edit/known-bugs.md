@@ -1,10 +1,11 @@
 # Known Bugs
 
-* Sideview editing of a room with a background map does not render the
-  background during editing (an example room is the item room in Palace 1;
-  room 08).
+* Turning palaces to stone does not work correctly if you edit the
+  overworld maps.  A temporary workaround is to disable turning palaces to
+  stone in *Miscellaneous Hacks*.
 
-  Workaround: make your edits, **Commit to ROM**, then use the *Map*
-  combo box to re-select the same room to view your changes overlaid on top
-  of the background map.
-
+* The overworld transfer IDs for *New Kasuto* and *Palace 6* assume that you
+  want these locations to be hidden (like they are in the vanilla game).
+  If you unhide them using a different tool, the placement of the transfer IDs
+  in the overworld editor will be incorrect.
+  There currently is no workaround.
