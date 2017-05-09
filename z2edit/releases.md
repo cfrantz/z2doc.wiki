@@ -2,7 +2,7 @@
 
 * Version 0.2.2 (08 May 2017)
 
-  [z2edit-windows-v0.2.1.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peWERHd244d2hoT28)
+  [z2edit-windows-v0.2.2.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peWERHd244d2hoT28)
 
   * Implement a project file which keeps edit history.
   * Make the Project History dialog visible on startup.
