@@ -1,6 +1,6 @@
 # Releases
 
-* Version 0.3.0 (08 May 2017)
+* Version 0.3.0 (14 May 2017)
 
   [z2edit-windows-v0.3.0.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peOXBTbUlDQ1ZOeFk)
 
