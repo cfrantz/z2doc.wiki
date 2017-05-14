@@ -12,7 +12,7 @@ the commands for drawing a tree do not exist in palace areas.
 
 Sections:
 
-* [Map Commands](sideview-editor#Map Commands)
+* [Map Commands](sideview-editor#map-commands)
 * [Map Connections](sideview-connections)
 * [Enemy List](sideview-enemy-list)
 * [Item Availability](sideview-item-availability)
@@ -25,6 +25,31 @@ The *Map Commands* view shows the command list to draw this map.
 ![sideview-command-list](images/sideview-command-list.png)
 
 There are *lots* of parameters which control map drawing:
+
+#### Map Objects
+
+Each object on the map has its anchor point highlighed with a box.
+
+* ![item](images/command-item.png) Represents a normal map item, such as
+  a rock floor, lava, a pillar, etc.
+* ![item](images/command-floor.png) Represents a map command which sets a new
+  floor or ceiling height.
+* ![item](images/command-xskip.png) Represents a map command which advances
+  the map cursor (normally, you won't need to interact with this command).
+
+Each anchor point can be moved by dragging it with the mouse.
+
+Using the scroll-wheel inside of a normal map item will also adjust its `param`
+field (if it has one).  For example, the param field often controls the length
+or height of an object (e.g. the height of a pillar).
+
+Each anchor point has a right-click context dialog that allows you to edit
+its properties.
+
+![sideview-command-context](images/sideview-command-context.png)
+
+Note that if you `Copy` an object, it will be duplicated and placed in the
+exact same position as the existing object.  Drag it to a new location.
 
 #### Flags
 
