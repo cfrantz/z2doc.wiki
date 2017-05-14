@@ -1,5 +1,13 @@
 # Releases
 
+* Version 0.3.0 (08 May 2017)
+
+  [z2edit-windows-v0.3.0.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peOXBTbUlDQ1ZOeFk)
+
+  * Improve the sideview editor to allow dragging of objects and enemies.
+  * Fix bug compressing boulder/spider on the overworld (e.g. do not compress them).
+  * Fix bug displaying enemy names on non-overworlds.
+
 * Version 0.2.2 (08 May 2017)
 
   [z2edit-windows-v0.2.2.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peWERHd244d2hoT28)
