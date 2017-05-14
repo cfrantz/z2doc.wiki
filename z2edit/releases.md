@@ -1,17 +1,19 @@
 # Releases
 
-* Version 0.3.0 (14 May 2017)
+* Version 0.3.1 (14 May 2017)
 
-  [z2edit-windows-v0.3.0.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peOXBTbUlDQ1ZOeFk)
+  [z2edit-windows-v0.3.1.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-pebExNT0hqOHhRYTg)
 
   * Improve the sideview editor to allow dragging of objects and enemies.
   * Fix bug compressing boulder/spider on the overworld (e.g. do not compress them).
   * Fix bug displaying enemy names on non-overworlds.
+  * Fix bug saving project files in optimized builds.
+  * Improve performance of sideview editor on optimized builds.
 
 * Version 0.2.2 (08 May 2017)
 
-  [z2edit-windows-v0.2.2.zip](https://drive.google.com/uc?export=download&id=0B_KP7UN6J-peWERHd244d2hoT28)
-
+  * NOTE: v0.2.2 has a serious error saving `.z2prj` project files on Windows.
+    Please upgrade.
   * Implement a project file which keeps edit history.
   * Make the Project History dialog visible on startup.
   * Fix the continue from palaces hack.
