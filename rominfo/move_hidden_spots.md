@@ -67,22 +67,18 @@ bne      LDFD1                         ; $DFA3 D0 2C                   ;
 
 The game also hardcodes the Y position to which Link should return when exiting
 to the overworld. This Y coordinate includes the overworld offset and
-is stored at `{ bank:7 address:0xccc3 }`:
+is stored at `{ bank:7 address:0xccca }`, immediately after the *discrimator*.
+
+The *discriminator* is located at `{ bank:7 address:0xccc3 }`.  Recall
+that this contains the true X coodinate.  The *discriminator* allows the game
+to determine if the special return-to-overworld is from New Kasuto or from
+Hidden Palace.
 
 ```
 lda      #$3D                          ; $CCC3 A9 3D                   ; A = 3D
 cmp      $6A3F,y                       ; $CCC5 D9 3F 6A                ; Area Byte 1 (X Position)
 bne      LCCAF                         ; $CCC8 D0 E5                   ;
-```
-
-
-Lastly, the *discriminator* is located at `{ bank:7 address:0xccc3 }`.  Recall
-that this contains the true X coodinate:
-
-```
-lda      #$3D                          ; $CCC3 A9 3D                   ; A = 3D
-cmp      $6A3F,y                       ; $CCC5 D9 3F 6A                ; Area Byte 1 (X Position)
-bne      LCCAF                         ; $CCC8 D0 E5                   ;
+lda      #$51                          ; 0x1ccda $CCCA A9 51                   ; A = 51
 ```
 
 ## Hidden Palace
