@@ -65,6 +65,17 @@ cmp      #$3E                          ; $DFA1 C9 3E                   ; X Coord
 bne      LDFD1                         ; $DFA3 D0 2C                   ;
 ```
 
+The game also hardcodes the Y position to which Link should return when exiting
+to the overworld. This Y coordinate includes the overworld offset and
+is stored at `{ bank:7 address:0xccc3 }`:
+
+```
+lda      #$3D                          ; $CCC3 A9 3D                   ; A = 3D
+cmp      $6A3F,y                       ; $CCC5 D9 3F 6A                ; Area Byte 1 (X Position)
+bne      LCCAF                         ; $CCC8 D0 E5                   ;
+```
+
+
 Lastly, the *discriminator* is located at `{ bank:7 address:0xccc3 }`.  Recall
 that this contains the true X coodinate:
 
@@ -97,6 +108,15 @@ bne      bank2_Check_for_Spider_in_OW  ; $8373 D0 12                    ;
 lda      $74                           ; $8375 A5 74                    ; X position on map
 cmp      #$2D                          ; $8377 C9 2D                    ; X position of Hidden Palace call spot
 bne      bank2_Check_for_Spider_in_OW  ; $8379 D0 0C                    ;
+```
+
+The game also hardcodes the Y position to which Link should return when exiting
+to the overworld. This Y coordinate includes the overworld offset and
+is stored at `{ bank:7 address:0xccaf }`:
+
+```
+lda      #$66                          ; $CCAF A9 66                   ; A = 66
+bne      LCCCC                         ; $CCB1 D0 19                   ;
 ```
 
 Lastly, when Hidden Palace is revealed, a *PPU Macro* is executed.  The
@@ -144,5 +164,6 @@ To move the hidden spots:
 * Rewrite the operands of the `cmp` instructions which determine if Link can
   activate the spot.  Pay attention to the specific details of each
   spot (is it the true position, does it include the overworld offset, etc)
+* Rewrite the return Y coordinate.
 * Rewrite the specific bits of each spot: the *discriminator* for New Kasuto,
   and the *PPU macro* for Hidden Palace.
