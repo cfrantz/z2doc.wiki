@@ -150,6 +150,31 @@ bitfield, determining what to write requires knowledge of nearby tiles.
 I simply punted and ignored this and wrote a terminator byte (`$FF`) into
 byte 10 of the macro.
 
+## The Tile Transform Table
+
+If you want to move Hidden Palace or Hidden Kasuto to a location that is not
+a desert tile or forest tile (repsectively), you need to update the tile
+transfrom table.  At `{ bank:7 address:0xdf5e }` is a pair of 4-byte tables
+encoding *from* tiles (the first 4 bytes) and *to* tile (the second 4 bytes).
+When the game transforms the desert or forest tile into the palace or
+tile table, searches for the *from* tile in the table and turns it into the
+*to* tile.  If you were to move Hidden Palace to a different type of tile and
+neglect to update this table, Hidden Palace won't appear.
+
+
+From Lemmy's disassembly, these are the vanilla game values:
+
+```
+bank7_Table_for_OW_tiles_that_transform_into_another_type
+;0E -> 04   Rock   -> Desert
+;0F -> 04   Spider -> Desert
+;04 -> 02   Desert -> Palace
+;06 -> 00   Forest -> Town
+.byt    $0E,$0F,$04,$06                ; $DF5E 0E 0F 04 06
+bank7_Transform_into_this
+.byt    $04,$04,$02,$00                ; $DF62 04 04 02 00
+```
+
 ## Conclusion
 
 To move the hidden spots:
