@@ -140,7 +140,7 @@ To understand how to modify this macro, understand that the PPU address encodes
 the true position where the Palace tiles should appear:
 
 ```
-    ppu_addr1 = 0x2000 + 2 * (32*(y % 15) + (x % 16))
+    ppu_addr1 = 0x2000 + 2 * (32*(y % 15) + (x % 16)) + 0x800 * (y % 30 / 15)
     ppu_addr2 = ppu_addr1 + 32
 ```
 
