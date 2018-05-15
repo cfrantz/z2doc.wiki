@@ -155,9 +155,9 @@ byte 10 of the macro.
 If you want to move Hidden Palace or Hidden Kasuto to a location that is not
 a desert tile or forest tile (repsectively), you need to update the tile
 transfrom table.  At `{ bank:7 address:0xdf5e }` is a pair of 4-byte tables
-encoding *from* tiles (the first 4 bytes) and *to* tile (the second 4 bytes).
+encoding *from* tiles (the first 4 bytes) and *to* tiles (the second 4 bytes).
 When the game transforms the desert or forest tile into the palace or
-tile table, searches for the *from* tile in the table and turns it into the
+town tile, it searches for the *from* tile in the table and turns it into the
 *to* tile.  If you were to move Hidden Palace to a different type of tile and
 neglect to update this table, Hidden Palace won't appear.
 
